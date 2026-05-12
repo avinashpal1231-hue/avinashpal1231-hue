@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi 👋, I'm Avinash
 
-<!--
-**avinashpal1231-hue/avinashpal1231-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year CSE Student  
+🚀 GSSoC'26 Contributor  
+🐍 Learning Python, AI/ML and Open Source  
+📚 Currently exploring Git & GitHub  
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Git & GitHub
+- NumPy
+- Pandas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals for 2026
+- Contribute to Open Source
+- Build AI/ML Projects
+- Crack Internships
+
+## Connect with Me
+LinkedIn: https://www.linkedin.com/in/avinashpal06/
